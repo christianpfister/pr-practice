@@ -1,6 +1,6 @@
 # PR Practice
 
-This is a small repository used to to try out the GitHub pull request workflow.
+This is a small repository used to try out the GitHub pull request workflow.
 
 ## What this is for
 
